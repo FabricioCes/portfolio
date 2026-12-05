@@ -8,7 +8,7 @@ import { education } from "@cv"
   <ul>
     {
       education.map(
-        ({ institution, startDate, endDate, area }) => {
+        ({ institution, startDate, endDate, area, studyType }) => {
           const startYear = startDate
           const endYear = endDate
           const years = `${startYear} - ${endYear}`
@@ -25,7 +25,7 @@ import { education } from "@cv"
                 </header>
 
                 <footer>
-                  <p>{area}</p>
+                  <p>{studyType} in {area}</p>
                 </footer>
               </article>
             </li>

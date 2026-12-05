@@ -1,0 +1,38 @@
+---
+import Section from "../Section.astro"
+
+import { languages } from "@cv"
+---
+
+<Section title="Languages">
+  <ul>
+    {
+      languages.map(({ language, fluency }) => (
+        <li>
+          <span>{language}</span>
+          <time>{fluency}</time>
+        </li>
+      ))
+    }
+  </ul>
+</Section>
+
+<style>
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  li {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #444;
+  }
+
+  time {
+    color: #555;
+    font-size: 0.85rem;
+  }
+</style>

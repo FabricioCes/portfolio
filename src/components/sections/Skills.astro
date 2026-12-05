@@ -7,9 +7,14 @@ import { skills } from "@cv"
 <Section title="Skills">
   <ul>
     {
-      skills.map(({ name }) => (
+      skills.map(({ name, keywords }) => (
         <li>
-          <span>{name}</span>
+          <h3>{name}</h3>
+          <div>
+            {keywords.map((keyword) => (
+              <span>{keyword}</span>
+            ))}
+          </div>
         </li>
       ))
     }
@@ -18,12 +23,32 @@ import { skills } from "@cv"
 
 <style>
   ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 16px;
+  }
+
+  h3 {
+    min-width: 180px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #444;
+  }
+
+  div {
     display: inline-flex;
     gap: 8px;
     flex-wrap: wrap;
   }
 
-  li {
+  span {
     border-radius: 6px;
     background: #eee;
     color: black;

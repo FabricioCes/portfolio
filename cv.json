@@ -1,15 +1,12 @@
 {
   "basics": {
     "name": "Fabricio Céspedes Gómez",
-    "label": "Fullstack Developer",
+    "label": "Full Stack Developer | Node.js · React · Next.js",
     "image": "/me.jpg",
     "email": "fabricespedes@gmail.com",
     "phone": "+506 84385440",
-    "url": "https://github.com/FabricioCes",
-    "summary": "Full-Stack Developer with strong experience in building modern web and mobile applications using Next.js, React, TypeScript, TailwindCSS, and Shadcn UI, with a focus on scalable architecture and Server-Side Rendering (SSR). Skilled in integrating RESTful and GraphQL APIs, implementing CI/CD pipelines through Azure DevOps, and delivering high-performance, maintainable solutions.  Additionally, experienced in backend and cross-platform development with Node.js, C# (.NET), and Java, as well as database management using SQL, NoSQL, Supabase and Strapi. Passionate about clean code, Agile development (SCRUM), and leveraging AI-driven tools to enhance productivity and automation.",
+    "summary": "Full Stack Developer with experience building web applications end to end, from Node.js, TypeScript and REST APIs to React and Next.js interfaces. I have worked on a team across web, POS and mobile products, and I use AI tools in my workflow, including an AI chatbot connected to a database. I work in agile SCRUM teams.",
     "location": {
-      "address": "",
-      "postalCode": "08820",
       "city": "Alajuela",
       "countryCode": "CR",
       "region": "Costa Rica"
@@ -17,17 +14,14 @@
     "profiles": [
       {
         "network": "LinkedIn",
-        "username": "fabriciocg",
         "url": "https://www.linkedin.com/in/fabriciocg/"
       },
       {
         "network": "X",
-        "username": "fabri1001",
         "url": "https://x.com/fabri1001"
       },
       {
         "network": "GitHub",
-        "username": "FabricioCes",
         "url": "https://github.com/FabricioCes"
       }
     ]
@@ -38,17 +32,8 @@
       "position": "Frontend Developer",
       "url": "https://www.hikrutech.com/",
       "startDate": "2025",
-      "endDate": null,
-      "summary": "At my current role, I develop and maintain modern web applications using Next.js, TypeScript, TailwindCSS, and Shadcn UI, implementing Server-Side Rendering (SSR) for optimal performance and SEO. I am responsible for integrating and consuming RESTful APIs, ensuring efficient communication between the frontend and backend services. I manage version control and CI/CD pipelines through Azure DevOps, automating build, test, and deployment workflows for production environments. Following Agile methodologies under the SCRUM framework, I participate in sprint planning, backlog management, and the creation of user stories to support iterative and efficient development. Additionally, I utilize AI-powered tools to generate and enhance content, and perform end-to-end (E2E) testing using Playwright to ensure high-quality, stable releases.",
-      "highlights": [
-        "NextJS",
-        "Tailwindcss",
-        "Shadcn UI",
-        "Typescript",
-        "SSR",
-        "Azure DevOps",
-        "Azure"
-      ]
+      "endDate": "2026",
+      "summary": "Frontend Developer on a team building and maintaining modern web applications with Next.js, TypeScript, TailwindCSS and Shadcn UI. Collaborated with backend developers on REST API integrations and data flows, and contributed to performance, maintainability and quality improvements within a SCRUM team."
     },
     {
       "name": "Sistemas Ágil",
@@ -56,18 +41,7 @@
       "url": "https://www.sistemasagil.com/",
       "startDate": "2024",
       "endDate": "2025",
-      "summary": "I was part of the development team at Sistemas Ágil, where I was fully responsible for the company’s website and contributed to the development of a POS system in C#. I also gained experience developing mobile applications with React Native, including a restaurant order management app connected to a .NET API and an inventory tracking app. Additionally, I developed an AI-powered chatbot integrated with a supermarket database, capable of generating metrics and interactive dashboards for sales, products, and customer analytics.",
-      "highlights": [
-        "C#",
-        "React Native",
-        "AI",
-        "Chatbot",
-        "Metrics",
-        "Dashboards",
-        "Sales",
-        "Negotiation",
-        "Business Development"
-      ]
+      "summary": "Part of the development team at Sistemas Ágil, contributing to web, mobile and POS solutions. Collaborated on a point-of-sale system in C#, .NET API integrations and React Native mobile applications."
     },
     {
       "name": "REGAM Parts & Equipment",
@@ -75,250 +49,103 @@
       "url": "https://regamparts.com/",
       "startDate": "2022",
       "endDate": "2024",
-      "summary": "I developed a web catalog system featuring a dashboard for administrators and a customer-facing interface to browse products. The application was built using React and Firebase, following a SaaS architecture and a Mobile-First approach for both administrative and client views. Within the same project, I oversaw customer service operations, ensuring efficient communication and task management. I also collaborated with the sales team, gaining experience in customer acquisition, communication, negotiation, and overall business development.",
-      "highlights": [
-        "React",
-        "Firebase",
-        "SaaS",
-        "Mobile-First",
-        "Customer Service",
-        "Sales",
-        "Negotiation",
-        "Business Development"
-      ]
+      "summary": "Member of the team that built a web catalog platform with an admin panel and a customer-facing interface using React and Firebase. Worked alongside the sales and customer service teams to turn business needs into product features."
     }
   ],
   "education": [
     {
       "institution": "Universidad Autónoma de Centro América",
-      "url": "https://www.uaca.ac.cr/",
       "area": "Systems Engineering",
-      "studyType": "Bachelor",
       "startDate": "2022",
       "endDate": "2024",
-      "score": "8.5",
-      "courses": [
-        "SQL",
-        "C#",
-        "Java",
-        "Javascript",
-        "Visual Basic",
-        "Assembly",
-        "Python"
-      ]
+      "studyType": "Bachelor's"
     }
   ],
   "skills": [
     {
-      "name": "HTML",
-      "level": "Master",
+      "name": "Frontend",
       "keywords": [
-        "Web Development",
-        "Frontend"
+        "React",
+        "Next.js",
+        "React Native",
+        "TailwindCSS",
+        "Shadcn UI"
       ]
     },
     {
-      "name": "CSS",
-      "level": "Master",
+      "name": "Backend",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "Responsive Design"
-      ]
-    },
-    {
-      "name": "JavaScript",
-      "level": "Master",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "Fullstack"
-      ]
-    },
-    {
-      "name": "Tailwind",
-      "level": "Advanced",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "CSS Framework",
-        "Responsive Design"
-      ]
-    },
-    {
-      "name": "TypeScript",
-      "level": "Advanced",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "JavaScript Superset"
-      ]
-    },
-    {
-      "name": "Node",
-      "level": "Advanced",
-      "keywords": [
-        "Web Development",
-        "Backend",
+        "Node.js",
+        "TypeScript",
         "JavaScript",
-        "Server"
+        "REST APIs",
+        "GraphQL",
+        "Strapi",
+        "C#",
+        ".NET"
       ]
     },
     {
-      "name": "MySQL",
-      "level": "Advanced",
+      "name": "Databases",
       "keywords": [
-        "Databases",
-        "SQL",
-        "Data Storage",
-        "Backend"
+        "MySQL",
+        "Supabase",
+        "Firebase"
       ]
     },
     {
-      "name": "Git",
-      "level": "Advanced",
+      "name": "Tools & Testing",
       "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code"
+        "Git",
+        "GitHub",
+        "Azure DevOps",
+        "Playwright"
       ]
     },
     {
-      "name": "GraphQL",
-      "level": "Advanced",
+      "name": "Artificial Intelligence",
       "keywords": [
-        "GraphQL React",
-        "Apollo Server",
-        "Strapi GraphQL"
+        "LLMs",
+        "AI tools",
+        "Chatbots",
+        "Automation"
       ]
-    },
-    {
-      "name": "GitHub",
-      "level": "Advanced",
-      "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code",
-        "Git"
-      ]
-    },
-    {
-      "name": "Next.js",
-      "level": "Advanced",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "React Framework",
-        "SSR",
-        "Static Generation"
-      ]
-    },
-    {
-      "name": "React",
-      "level": "Advanced",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "JavaScript Library",
-        "UI"
-      ]
-    },
-    {
-      "name": "React Native",
-      "level": "Advanced",
-      "keywords": [
-        "Mobile",
-        "Frontend",
-        "UI"
-      ]
-    },
-    {
-      "name": "Strapi",
-      "level": "Advanced",
-      "keywords": [
-        "CMS Framework",
-        "Frontend",
-        "JavaScript Library",
-        "UI"
-      ]
-    },
-    {
-      "name": "Shadcn UI",
-      "level": "Advanced",
-      "keywords": [
-        "UI",
-        "Components Library",
-        "Tailwindcss",
-        "UI"
-      ]
-    }
-  ],
-  "languages": [
-    {
-      "language": "Spanish",
-      "fluency": "Native speaker"
-    },
-    {
-      "language": "English",
-      "fluency": "Advanced"
-    }
-  ],
-  "interests": [
-    {
-      "name": "Wildlife",
-      "keywords": [
-        "Ferrets",
-        "Unicorns"
-      ]
-    }
-  ],
-  "references": [
-    {
-      "name": "Franklin Gómez",
-      "reference": "Regam Parts & Equipment - +506 8549-8127"
     }
   ],
   "projects": [
     {
-      "name": "Order Magnament App",
+      "name": "SuSinpe",
       "isActive": true,
-      "description": "Can connect to Restaurant POS System to take orders from customers.",
+      "description": "Automatic verification of SINPE Móvil payments for merchants. Reads bank notification emails to confirm the amount, validity and that the receipt has not been used before. Includes a REST API.",
       "highlights": [
-        "POS",
-        "Users",
-        "Authentication",
-        "REACT Native",
-        ".NET",
-        "Typescript"
+        "Node.js",
+        "REST APIs",
+        "Automation",
+        "Payments",
+        "AES-256-GCM"
       ],
-      "url": "https://github.com/FabricioCes/orders-mobile"
+      "url": "https://susinpe.com"
     },
     {
-      "name": "5court Soccer Field Admin App",
+      "name": "Armansory",
       "isActive": true,
-      "description": "Admin app for 5court soccer field management, with customers, payments and matches control.",
+      "description": "Website for a masonry and construction company in Cape Cod, Massachusetts, with a quote request form.",
       "highlights": [
-        "NextJS",
-        "Supabase",
-        "Shadcn UI",
-        "Typescript"
+        "Next.js",
+        "Website",
+        "Forms"
       ],
-      "url": "https://5court-demo.vercel.app"
+      "url": "https://armansory.com"
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Advanced"
     },
     {
-      "name": "Go Pos UI",
-      "isActive": true,
-      "description": "Point of Sale UI with NextJS, Tauri and python backend.",
-      "highlights": [
-        "NextJS",
-        "Chadcn UI",
-        "Typescript",
-        "Python",
-        "Tauri"
-      ],
-      "url": "https://go-pos.vercel.app/"
+      "language": "Spanish",
+      "fluency": "Native"
     }
   ]
 }

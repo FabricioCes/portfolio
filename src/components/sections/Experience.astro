@@ -8,9 +8,9 @@ import { work } from "@cv"
   <ul>
     {
       work.map(
-        ({ name, startDate, endDate, position, summary, highlights }) => {
+        ({ name, startDate, endDate, position, summary }) => {
           const startYear = startDate
-          const endYear = endDate ? endDate : "Actualidad"
+          const endYear = endDate ? endDate : "Present"
           const years = `${startYear} - ${endYear}`
 
           return (
